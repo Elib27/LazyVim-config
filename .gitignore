@@ -1,0 +1,4 @@
+.deps/
+lazy-lock.json
+lazy-report.json
+/plugin/
